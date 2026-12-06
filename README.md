@@ -46,10 +46,31 @@ The platform brings essential cybersecurity capabilities into a unified workspac
 
 ## 🛠️ Technology Stack
 
-Technology choices and integrations will be documented as the implementation evolves.
-
 | Component | Technology |
 |---|---|
+| Frontend | React 19, TypeScript, Vite, Tailwind CSS 4, Motion, Lucide |
+| Backend | Express (Node.js) |
+| AI Integration | Google Gemini (`@google/genai`) |
+| Database | Not used yet (mock threat data in `src/data`) |
+| Deployment | Google AI Studio / Cloud Run |
+
+## ▶️ Run Locally
+
+Requires Node.js 20.19+ or 22.12+.
+
+```sh
+npm install
+cp .env.example .env   # set GEMINI_API_KEY
+npm run dev            # http://localhost:3000
+```
+
+| Command | Description |
+|---|---|
+| `npm run build` | Production build |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | TypeScript type check |
+
+---|---|
 | Frontend | TBD |
 | Backend | TBD |
 | AI Integration | TBD |
